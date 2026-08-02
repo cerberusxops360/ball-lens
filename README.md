@@ -31,6 +31,17 @@ python verification/move2.py       # conservation law measurements
 
 This program operates under a locked research charter whose standards include: no concept admitted as fundamental if it can emerge from something simpler; every derivation must attempt to invalidate itself; adversarial predictions are staked before results exist; and defective tests are voided rather than reinterpreted. Contradictions are treated as discoveries.
 
+## Serialized copies and provenance
+
+Git guarantees every clone of this repository is byte-identical; that is the integrity model, and the release tags plus the OpenTimestamps proof in `provenance/` (a Bitcoin-anchored timestamp of the release commit hash) constitute the public priority record, verifiable with `ots verify` against any Bitcoin node, independent of GitHub or the author.
+
+For distribution as a document, a serialized PDF of the proofs note is available: each download carries a unique serial (visible in the footer, embedded in the metadata) recorded in the program's provenance ledger.
+
+- Download: <https://tb-serial.spring-term-f73b.workers.dev/d/ball-lens>
+- Verify a copy's serial: `https://tb-serial.spring-term-f73b.workers.dev/verify/<serial>`
+
+The repository is the canonical source; serialized PDFs are typeset copies of `papers/BALL-LENS-LEMMA.md` for citation and sharing.
+
 ## Priority and attribution
 
 These results, their proofs, and the verification code are the original work of Adam Bishop. This repository and its release tags constitute the public timestamp. A DOI-minted archival release (Zenodo) accompanies the first tag. Prior-art notes: the classical Alexandrov interval of Minkowski causal order is a two-cone intersection, and interval-based dimension estimators exist in causal set theory (Myrheim; Meyer); the results here concern a different construction (a pair-relative order from a graph-metric potential on arbitrary discrete substrates), whose interval is shown to be a metric-ball lens exactly, with exact lattice forms. Measured ordering fractions of this construction are shown to be DISTINCT from the causal-set estimator's values, including on Poisson substrates; no causal-set correspondence is claimed.

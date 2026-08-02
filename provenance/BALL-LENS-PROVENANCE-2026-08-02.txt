@@ -1,0 +1,12 @@
+BALL-LENS PROVENANCE MANIFEST
+Date: 2026-08-02
+Repository: https://github.com/cerberusxops360/ball-lens (public)
+HEAD commit (first public release): be3570953658f9a3bf03c7726a5a79c9ad290f81
+Serialization template pdf sha256: f40c8b6eceed039c8df12693a9b6a3fb3915e6a82a5e6d25a4e0a4fc198c410c
+Serialized download endpoint: https://tb-serial.spring-term-f73b.workers.dev/d/ball-lens
+Serial verification: https://tb-serial.spring-term-f73b.workers.dev/verify/<serial>
+Statement: the commit hash above transitively fixes the entire repository
+content of the first public release, including the proofs note
+(papers/BALL-LENS-LEMMA.md), the ground-truth log, and the verification
+scripts. Anchoring this manifest anchors all of it.
+Owner: Adam Bishop (adam@xops360.com, ORCID 0009-0000-4569-3726)
