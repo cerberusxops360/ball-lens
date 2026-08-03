@@ -13,3 +13,4 @@ and the release notes. Anchoring this manifest anchors all of it. The
 serialized-PDF distribution will be regenerated at final v2.0.0; the v1
 endpoints remain valid for the v1 artifact.
 Owner: Adam Bishop (adam@xops360.com, ORCID 0009-0000-4569-3726)
+Bitcoin attestation: block 960856 (upgraded 2026-08-03; three of four calendars returned attestations). Verify with: ots verify BALL-LENS-PROVENANCE-2026-08-03-rc1.txt.ots
