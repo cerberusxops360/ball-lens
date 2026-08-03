@@ -2,8 +2,15 @@
 
 **Exact results on cone-order intervals, counting geometry, and dimension recovery on discrete substrates.**
 
-Author: **Adam Bishop** (ORCID: 0009-0000-4569-3726) · First public release: 2026-08-01
+Author: **Adam Bishop** (ORCID: 0009-0000-4569-3726)
+Current: **v2.0.0-rc1**, a release candidate under external review · First public release: v1.0.0, 2026-08-01
 Text: CC BY 4.0 · Code: MIT · See CITATION.cff
+
+> GitHub still shows v1.0.0 as the latest release because v2.0.0-rc1 is
+> deliberately flagged as a pre-release: it has not yet been through
+> independent human review. Results 6 and 7 below, both new papers, the
+> published cold review, and REVIEWERS.md are all in v2.0.0-rc1. Read
+> that one.
 
 This repository stakes the first proven results of an ongoing research program investigating which physical structures emerge from minimal primitives (a set with a graph metric and a counting measure). **Scope discipline: everything in `papers/` is proven mathematics, independently machine-verified by the scripts in `verification/`. The broader physical program is ongoing and is NOT claimed here.** Internal claim numbers (C-xxx) reference the program's research ledger; the corresponding artifacts will be published as they reach release quality.
 
