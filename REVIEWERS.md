@@ -41,6 +41,12 @@ cold review (COLD-REVIEW-DEBRIEF.md, published verbatim) caught a
 geometric misdescription in Theorem 3 of the interface paper by direct
 computation. That is the standard this repository invites.
 
+If you want to attack the process rather than the mathematics, the
+program's governance records are public at
+https://github.com/cerberusxops360/program-record, including a test of
+the author's own that was declared void after running flawlessly. Its
+AUDIT.md asks the same favour this file does, aimed at the method.
+
 ## Known weak joints (the author's own list)
 
 - **Whole-boundary formulas** (EXACT-INTERFACE-FORMS, computational

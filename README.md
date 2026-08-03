@@ -24,6 +24,16 @@ This repository stakes the first proven results of an ongoing research program i
 6. **Exact interface counts and conversion factors** (v2, `papers/EXACT-INTERFACE-FORMS.md`). Shell and cap counts in closed form at every D on king and triangular substrates (caps 12D+5, 3(2D+1), 4D+3; conversions to 3, 3, 2), with a symmetry proof that the conversion is direction-independent in ensemble mean on rigid-motion-invariant random substrates (single-realization concentration is a stated hypothesis, not a theorem), and an elementary corollary to Kim's classification: the volume element collapses the infinite-dimensional 1+1 causal group to Poincare(1,1).
 7. **A sharp identifiability boundary for winding on diluted causal cylinders** (v2, `papers/WINDING-IDENTIFIABILITY.md`). Over arbitrary edge-constraint-satisfying assignments, winding is provably NOT determined (explicit witnesses on all 18 heavy-dilution grid substrates); over faithful per-level-injective embeddings it IS determined up to one global sign, by universal theorems on two subclasses and complete exhaustive certificates on the entire 30-substrate grid. The uniform diluted-class theorem is posed as an OPEN PROBLEM, boxed in the paper, with a complete certifier and counterexample toolkit provided.
 
+## How this work is governed
+
+The research program behind these results keeps append-only records: stakes
+filed before work runs, tests that can be declared void, adversarial review
+before release. Those records are published as a companion repository,
+[program-record](https://github.com/cerberusxops360/program-record), so the
+method can be checked rather than taken on trust. It includes a test of this
+program's own that was declared void after executing flawlessly, and the
+review that found an error in one of the theorems published here.
+
 ## Reviewers: start at REVIEWERS.md
 
 It lists the claims most worth attacking, the known weak joints, how to
