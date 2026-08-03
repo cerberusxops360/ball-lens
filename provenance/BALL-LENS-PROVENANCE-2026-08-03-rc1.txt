@@ -1,0 +1,15 @@
+BALL-LENS PROVENANCE MANIFEST
+Date: 2026-08-03
+Repository: https://github.com/cerberusxops360/ball-lens (public)
+Release tag: v2.0.0-rc1
+HEAD commit (v2.0.0-rc1 release candidate): 33fce56cfd9bd707150f539fad0c2b8e0b95c10a
+Statement: the commit hash above transitively fixes the entire repository
+content of the v2.0.0-rc1 release candidate, including the two new papers
+(papers/EXACT-INTERFACE-FORMS.md and papers/WINDING-IDENTIFIABILITY.md),
+the verification scripts and their captured reference outputs, the
+machine-readable claim manifest (verification/MANIFEST.json), the
+published cold-review debrief (COLD-REVIEW-DEBRIEF.md), REVIEWERS.md,
+and the release notes. Anchoring this manifest anchors all of it. The
+serialized-PDF distribution will be regenerated at final v2.0.0; the v1
+endpoints remain valid for the v1 artifact.
+Owner: Adam Bishop (adam@xops360.com, ORCID 0009-0000-4569-3726)
