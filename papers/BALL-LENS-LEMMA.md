@@ -1,7 +1,9 @@
 # The Ball-Lens Structure of Cone-Order Intervals
 Proofs note for C-115, C-116, C-119, and the new master lemma C-123.
 Fingerprint: fp-docu-gtproofs-balllens-v1 | Date: 2026-08-01 | Author: Adam Bishop
-Status: proven. Every numerical claim below was verified computationally in the ground-truth session (execution/results/KT-0019N-GROUNDTRUTH-LOG.md) before or alongside its proof.
+Status: proven. Every numerical claim below was verified computationally in the ground-truth measurement session before or alongside its proof.
+
+Terminology note for outside readers: identifiers of the form C-nnn and F-nnn are internal ledger claim numbers, retained for traceability to the program's append-only records; "KT-0019.N" names the internal measurement campaign those records belong to. No external context is needed to read the mathematics.
 
 ## Setting
 
@@ -19,7 +21,7 @@ Remark. The interval of the pair-relative cone order is a purely metric object: 
 
 If the substrate's ball volumes satisfy |B(p, R)| = c R^n (1 + O(1/R)) uniformly, then N(x, y) = ell(u) D^n (1 + O(1/D)), where ell(u) is the lens-shape factor of two radius-D balls at separation D in direction u. Hence log N / log D tends to n on every substrate with n-dimensional ball growth, in every direction.
 
-Consequence for the program: the F-001 dimension channel is a THEOREM modulo ball-volume scaling, which is the definition of the substrate's metric dimension. Dimension recovery by order-plus-counting is not an empirical property of particular lattices; it is inherited from metric dimension through the lens. The ground-truth measurements (nine lattice configurations, Poisson substrates in 2D and 3D) are instances.
+Consequence for the program: the dimension-recovery channel (F-001) is a THEOREM modulo ball-volume scaling, which is the definition of the substrate's metric dimension. Dimension recovery by order-plus-counting is not an empirical property of particular lattices; it is inherited from metric dimension through the lens. The ground-truth measurements (nine lattice configurations, Poisson substrates in 2D and 3D) are instances.
 
 ## Corollary 2 (King closed form, C-115)
 
@@ -27,11 +29,11 @@ On the king lattice (L-infinity metric), balls are axis-aligned boxes, and the i
 
   N(D) = (D+1)^a (2D+1)^t, exactly, for every D.
 
-Local slope between consecutive separations: a D/(D+1) + 2 t D/(2D+1), monotone increasing to n from below. This is the exact finite-size correction observed as run 2's PASS-1 drift. Verified exact to D = 400 (n = 2) and D = 60 (n = 3), and the box structure verified directly (interval = product of contiguous coordinate ranges).
+Local slope between consecutive separations: a D/(D+1) + 2 t D/(2D+1), monotone increasing to n from below. This is the exact finite-size correction observed as slow upward drift in the measurement runs before the closed form was in hand. Verified exact to D = 400 (n = 2) and D = 60 (n = 3), and the box structure verified directly (interval = product of contiguous coordinate ranges).
 
 ## Corollary 3 (Persistent amplitude anisotropy, C-116)
 
-The prefactor ell(u) is the lens-shape factor of the substrate's unit ball; it is a property of the ball's SHAPE, not of scale, so directional amplitude ratios persist as D grows. On the king lattice the axis-to-face-diagonal ratio is exactly ((D+1)(2D+1))^{...} per Corollary 2, tending to 2^{delta t}. Anisotropy of the counting calibration is substrate-ball geometry; the exponent (dimension) is shape-independent. This is the quantitative sector/mixed split: exponent sector-clean, prefactor substrate-tainted.
+The prefactor ell(u) is the lens-shape factor of the substrate's unit ball; it is a property of the ball's SHAPE, not of scale, so directional amplitude ratios persist as D grows. On the king lattice the axis-to-face-diagonal ratio is exactly ((D+1)(2D+1))^{...} per Corollary 2, tending to 2^{delta t}. Anisotropy of the counting calibration is substrate-ball geometry; the exponent (dimension) is shape-independent. The quantitative moral: the exponent is substrate-independent, while the prefactor carries the substrate's ball shape (in the program's internal vocabulary, the exponent is sector-clean and the prefactor substrate-tainted).
 
 ## Theorem 2 (Triangular rationals, C-119)
 
@@ -47,7 +49,7 @@ Consequence: triangular prefactor anisotropy is also persistent (1 vs 5/4 vs 31/
 
 ## Corollary 4 (Pair-relativity, C-120, explained)
 
-I(z, w) = B(z, d(z,w)) intersect B(w, d(z,w)) uses balls of the INNER pair's own radius. Nothing constrains these balls to lie inside B(x, D) intersect B(y, D), so nested containment fails generically; the measured escape fractions (king 0.7 percent, triangular 12.9 percent) are lens-geometry overhang. The relational character of the order (0014: order is indexical to the comparison pair) is thereby not merely consistent but geometrically necessary: each pair's causal interval is built from its own balls.
+I(z, w) = B(z, d(z,w)) intersect B(w, d(z,w)) uses balls of the INNER pair's own radius. Nothing constrains these balls to lie inside B(x, D) intersect B(y, D), so nested containment fails generically; the measured escape fractions (king 0.7 percent, triangular 12.9 percent) are lens-geometry overhang. The relational character of the order (internal note 0014: the order is indexical to the comparison pair) is thereby not merely consistent but geometrically necessary: each pair's causal interval is built from its own balls.
 
 ## Note on the random-substrate constant (C-121/C-122 context)
 

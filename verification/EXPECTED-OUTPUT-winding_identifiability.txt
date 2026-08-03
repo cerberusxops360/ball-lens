@@ -1,0 +1,86 @@
+A. Faithful-class exhaustive certificates (complete search):
+  N= 6 p=1.00 s=1: RIGID sigs=2 nodes=238
+  N= 6 p=1.00 s=2: RIGID sigs=2 nodes=238
+  N= 6 p=1.00 s=3: RIGID sigs=2 nodes=238
+  N= 8 p=1.00 s=1: RIGID sigs=2 nodes=410
+  N= 8 p=1.00 s=2: RIGID sigs=2 nodes=410
+  N= 8 p=1.00 s=3: RIGID sigs=2 nodes=410
+  N=12 p=1.00 s=1: RIGID sigs=2 nodes=898
+  N=12 p=1.00 s=2: RIGID sigs=2 nodes=898
+  N=12 p=1.00 s=3: RIGID sigs=2 nodes=898
+  N= 8 p=0.90 s=1: RIGID sigs=2 nodes=504
+  N= 8 p=0.90 s=2: RIGID sigs=2 nodes=672
+  N= 8 p=0.90 s=3: RIGID sigs=2 nodes=558
+  N= 8 p=0.80 s=1: RIGID sigs=2 nodes=1562
+  N= 8 p=0.80 s=2: RIGID sigs=2 nodes=1210
+  N= 8 p=0.80 s=3: RIGID sigs=2 nodes=4090
+  N= 8 p=0.75 s=1: RIGID sigs=2 nodes=2826
+  N= 8 p=0.75 s=2: RIGID sigs=2 nodes=4344
+  N= 8 p=0.75 s=3: RIGID sigs=2 nodes=5634
+  N= 8 p=0.75 s=4: RIGID sigs=2 nodes=1260
+  N= 8 p=0.75 s=5: RIGID sigs=2 nodes=5444
+  N= 8 p=0.70 s=1: RIGID sigs=2 nodes=72332
+  N= 8 p=0.70 s=2: RIGID sigs=2 nodes=11112
+  N= 8 p=0.70 s=3: RIGID sigs=2 nodes=6740
+  N= 8 p=0.70 s=4: RIGID sigs=2 nodes=3096
+  N= 8 p=0.70 s=5: RIGID sigs=2 nodes=14605
+  N= 8 p=0.65 s=1: RIGID sigs=2 nodes=356044
+  N= 8 p=0.65 s=2: RIGID sigs=2 nodes=20186
+  N= 8 p=0.65 s=3: RIGID sigs=2 nodes=15498
+  N= 8 p=0.65 s=4: RIGID sigs=2 nodes=38900
+  N= 8 p=0.65 s=5: RIGID sigs=2 nodes=105537
+D. N-recoverability (max level occupancy == N):
+  N= 6 p=1.00 s=1: max occupancy 6 PASS
+  N= 6 p=1.00 s=2: max occupancy 6 PASS
+  N= 6 p=1.00 s=3: max occupancy 6 PASS
+  N= 8 p=1.00 s=1: max occupancy 8 PASS
+  N= 8 p=1.00 s=2: max occupancy 8 PASS
+  N= 8 p=1.00 s=3: max occupancy 8 PASS
+  N=12 p=1.00 s=1: max occupancy 12 PASS
+  N=12 p=1.00 s=2: max occupancy 12 PASS
+  N=12 p=1.00 s=3: max occupancy 12 PASS
+  N= 8 p=0.90 s=1: max occupancy 8 PASS
+  N= 8 p=0.90 s=2: max occupancy 8 PASS
+  N= 8 p=0.90 s=3: max occupancy 8 PASS
+  N= 8 p=0.80 s=1: max occupancy 8 PASS
+  N= 8 p=0.80 s=2: max occupancy 8 PASS
+  N= 8 p=0.80 s=3: max occupancy 8 PASS
+  N= 8 p=0.75 s=1: max occupancy 8 PASS
+  N= 8 p=0.75 s=2: max occupancy 8 PASS
+  N= 8 p=0.75 s=3: max occupancy 8 PASS
+  N= 8 p=0.75 s=4: max occupancy 8 PASS
+  N= 8 p=0.75 s=5: max occupancy 8 PASS
+  N= 8 p=0.70 s=1: max occupancy 8 PASS
+  N= 8 p=0.70 s=2: max occupancy 8 PASS
+  N= 8 p=0.70 s=3: max occupancy 8 PASS
+  N= 8 p=0.70 s=4: max occupancy 8 PASS
+  N= 8 p=0.70 s=5: max occupancy 8 PASS
+  N= 8 p=0.65 s=1: max occupancy 8 PASS
+  N= 8 p=0.65 s=2: max occupancy 8 PASS
+  N= 8 p=0.65 s=3: max occupancy 8 PASS
+  N= 8 p=0.65 s=4: max occupancy 8 PASS
+  N= 8 p=0.65 s=5: max occupancy 8 PASS
+B. Relaxed-class witnesses (existence; 18 heavy substrates):
+  N=8 p=0.80 s=1: witness edges_ok=True |shift|=18 collisions=106 PASS
+  N=8 p=0.80 s=2: witness edges_ok=True |shift|=19 collisions=112 PASS
+  N=8 p=0.80 s=3: witness edges_ok=True |shift|=2 collisions=100 PASS
+  N=8 p=0.75 s=1: witness edges_ok=True |shift|=13 collisions=103 PASS
+  N=8 p=0.75 s=2: witness edges_ok=True |shift|=11 collisions=59 PASS
+  N=8 p=0.75 s=3: witness edges_ok=True |shift|=2 collisions=89 PASS
+  N=8 p=0.75 s=4: witness edges_ok=True |shift|=1 collisions=94 PASS
+  N=8 p=0.75 s=5: witness edges_ok=True |shift|=19 collisions=106 PASS
+  N=8 p=0.70 s=1: witness edges_ok=True |shift|=9 collisions=105 PASS
+  N=8 p=0.70 s=2: witness edges_ok=True |shift|=9 collisions=61 PASS
+  N=8 p=0.70 s=3: witness edges_ok=True |shift|=2 collisions=7 PASS
+  N=8 p=0.70 s=4: witness edges_ok=True |shift|=5 collisions=70 PASS
+  N=8 p=0.70 s=5: witness edges_ok=True |shift|=5 collisions=101 PASS
+  N=8 p=0.65 s=1: witness edges_ok=True |shift|=1 collisions=96 PASS
+  N=8 p=0.65 s=2: witness edges_ok=True |shift|=14 collisions=113 PASS
+  N=8 p=0.65 s=3: witness edges_ok=True |shift|=2 collisions=7 PASS
+  N=8 p=0.65 s=4: witness edges_ok=True |shift|=1 collisions=73 PASS
+  N=8 p=0.65 s=5: witness edges_ok=True |shift|=4 collisions=96 PASS
+C. Folds (complete enumeration of step-bounded bijections):
+  N=6: degree counts {-1: 10, 0: 12, 1: 10} PASS
+  N=8: degree counts {-1: 21, 0: 16, 1: 21} PASS
+  N=12: degree counts {-1: 98, 0: 24, 1: 98} PASS
+ALL PASS

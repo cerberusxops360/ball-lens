@@ -13,16 +13,38 @@ This repository stakes the first proven results of an ongoing research program i
 2. **Universal dimension recovery.** Interval cardinality scales as the lens volume; on any substrate with ball growth c R^n, the log-log slope of interval count against separation converges to n in every direction. Dimension recovery by order-plus-counting is inherited from metric dimension.
 3. **Exact lattice closed forms.** King-move (Chebyshev) substrates: N(D) = (D+1)^a (2D+1)^t exactly, with the exact finite-size local-slope correction. Triangular substrates: directional constants are exact rationals (1, 5/4, 31/25), equal to hexagon-lens areas.
 4. **Persistent anisotropy theorem.** The counting prefactor is the substrate ball's shape and does not wash out with scale on deterministic lattices; on Poisson random geometric substrates it is isotropic (measured, 2D and 3D).
-5. **A derived discrete conservation law.** d(count)/d(tau) = A(S) / kappa(S), with A the interface crossing count and kappa the mean interface in-degree; measured constant and isotropic on the homogeneous random class.
+5. **A derived discrete conservation law.** d(count)/d(tau) = A(S) / kappa(S), with A the interface crossing count and kappa the mean interface in-degree; measured constant and isotropic in ensemble mean on the homogeneous random class, and now EXACT on lattices: see result 6.
+6. **Exact interface counts and conversion factors** (v2, `papers/EXACT-INTERFACE-FORMS.md`). Shell and cap counts in closed form at every D on king and triangular substrates (caps 12D+5, 3(2D+1), 4D+3; conversions to 3, 3, 2), with a symmetry proof that the conversion is direction-independent in ensemble mean on rigid-motion-invariant random substrates (single-realization concentration is a stated hypothesis, not a theorem), and an elementary corollary to Kim's classification: the volume element collapses the infinite-dimensional 1+1 causal group to Poincare(1,1).
+7. **A sharp identifiability boundary for winding on diluted causal cylinders** (v2, `papers/WINDING-IDENTIFIABILITY.md`). Over arbitrary edge-constraint-satisfying assignments, winding is provably NOT determined (explicit witnesses on all 18 heavy-dilution grid substrates); over faithful per-level-injective embeddings it IS determined up to one global sign, by universal theorems on two subclasses and complete exhaustive certificates on the entire 30-substrate grid. The uniform diluted-class theorem is posed as an OPEN PROBLEM, boxed in the paper, with a complete certifier and counterexample toolkit provided.
+
+## Reviewers: start at REVIEWERS.md
+
+It lists the claims most worth attacking, the known weak joints, how to
+report a counterexample, and the standing commitment that negative
+results are welcomed and remain in the record. For what changed in this
+release, see RELEASE-NOTES-v2.0.0-rc1.md; the pre-release cold review
+that gated it is published verbatim in COLD-REVIEW-DEBRIEF.md.
+
+## What this release is and is not
+
+This release presents self-contained mathematical results arising from
+the program: exact interval and interface-count formulas, and a sharp
+identifiability boundary for winding on finite causal cylinders. It does
+not establish a physical theory. Proofs, exhaustive certificates,
+explicit counterexamples, and open problems are included for independent
+review, with every claim's strength stated in
+`verification/MANIFEST.json`.
 
 ## Verify everything yourself
 
 ```
 pip install numpy scipy shapely
-python verification/ground.py      # replication + closed forms + dimension recovery
-python verification/battery1.py    # decoupling proof-check, exact rationals, additivity
-python verification/battery2.py    # pair-relativity, 3D random substrates, ordering fractions
-python verification/move2.py       # conservation law measurements
+python verification/ground.py                    # replication + closed forms + dimension recovery
+python verification/battery1.py                  # decoupling proof-check, exact rationals, additivity
+python verification/battery2.py                  # pair-relativity, 3D random substrates, ordering fractions
+python verification/move2.py                     # conservation law measurements
+python verification/interface_forms.py           # exact shell/cap/boundary forms (v2)
+python verification/winding_identifiability.py   # certificates, witnesses, folds (v2)
 ```
 
 `results/GROUND-TRUTH-LOG.md` records the full measurement session, including one falsified expectation of the author's own (nested-interval containment fails, quantifiably, because the order is pair-relative) — kept in the record deliberately.

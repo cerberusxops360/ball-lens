@@ -1,12 +1,13 @@
 cff-version: 1.2.0
-title: "ball-lens: exact results on cone-order intervals and counting geometry on discrete substrates"
+title: "ball-lens: exact results on cone-order intervals, interface counts, and winding identifiability on discrete substrates"
 message: "If you use these results or code, please cite this repository."
 type: software
 authors:
   - family-names: Bishop
     given-names: Adam
     orcid: "https://orcid.org/0009-0000-4569-3726"
-date-released: 2026-08-01
+version: "2.0.0-rc1"
+date-released: 2026-08-03
 license: MIT
 license-url: "https://opensource.org/licenses/MIT"
 repository-code: "https://github.com/cerberusxops360/ball-lens"

@@ -1,0 +1,94 @@
+{
+  "manifest_version": "1.0",
+  "date": "2026-08-03",
+  "author": "Adam Bishop",
+  "orcid": "0009-0000-4569-3726",
+  "papers": {
+    "papers/BALL-LENS-LEMMA.md": {
+      "claims": [
+        {"id": "ball-lens-lemma", "kind": "theorem",
+         "statement": "I(x,y) = B(x,D) intersect B(y,D) on any connected graph",
+         "verified_by": "verification/ground.py", "strength": "proof + machine check"},
+        {"id": "king-closed-form", "kind": "theorem",
+         "statement": "N(D) = (D+1)^a (2D+1)^t exactly on king lattices",
+         "verified_by": "verification/ground.py, verification/battery1.py",
+         "strength": "proof + exact check to D=400 (2D), D=60 (3D)"},
+        {"id": "triangular-rationals", "kind": "theorem",
+         "statement": "triangular directional constants are exactly 1, 5/4, 31/25",
+         "verified_by": "verification/battery1.py",
+         "strength": "proof route + Richardson-pinned check"},
+        {"id": "dimension-recovery", "kind": "corollary",
+         "statement": "log N / log D tends to n on any substrate with n-dimensional ball growth",
+         "verified_by": "verification/ground.py, verification/rgg.py, verification/rgg3thick.py",
+         "strength": "proof + measured instances"},
+        {"id": "conservation-identity", "kind": "measurement",
+         "statement": "d(count)/d(tau) = A(S)/kappa(S) with kappa constant and isotropic on the homogeneous random class",
+         "verified_by": "verification/move2.py", "strength": "measured; exact lattice forms now proven in EXACT-INTERFACE-FORMS"}
+      ]
+    },
+    "papers/EXACT-INTERFACE-FORMS.md": {
+      "claims": [
+        {"id": "cap-king-axis", "kind": "theorem",
+         "statement": "shell 4D+5, cap 12D+5, conversion (12D+5)/(4D+5) -> 3",
+         "verified_by": "verification/interface_forms.py",
+         "strength": "proof (vertex-class table) + exact check 8<=D<=48"},
+        {"id": "cap-king-diagonal", "kind": "theorem",
+         "statement": "shell 2D+3, cap 3(2D+1), conversion -> 3",
+         "verified_by": "verification/interface_forms.py",
+         "strength": "proof + exact check 8<=D<=48"},
+        {"id": "cap-triangular-axis", "kind": "theorem",
+         "statement": "shell 2D+3, cap 4D+3, conversion -> 2",
+         "verified_by": "verification/interface_forms.py",
+         "strength": "proof + exact check 8<=D<=48"},
+        {"id": "whole-boundary-forms", "kind": "computational-proposition",
+         "statement": "A_full = 18D+8, 12D+8, 8D+6; conversions -> 9/2, 6, 4",
+         "verified_by": "verification/interface_forms.py",
+         "strength": "exact check 8<=D<=48 ONLY; symbolic proof not included"},
+        {"id": "ensemble-isotropy", "kind": "theorem",
+         "statement": "E[kappa_cap] direction-independent under rigid-motion-invariant ensemble law",
+         "verified_by": "proof only (equivariance + Palm); measurements in move2.py are consistency instances",
+         "strength": "proof; single-realization concentration NOT claimed"},
+        {"id": "1p1-volume-collapse", "kind": "corollary",
+         "statement": "volume-preserving causal bijections of 1+1 Minkowski = Poincare(1,1); corollary to Kim's classification",
+         "verified_by": "proof only (rectangle argument)",
+         "strength": "elementary corollary; priority hedge restrained; see references"}
+      ]
+    },
+    "papers/WINDING-IDENTIFIABILITY.md": {
+      "claims": [
+        {"id": "relaxed-nonidentifiability", "kind": "theorem-with-witnesses",
+         "statement": "without per-level injectivity, winding is not determined: witnesses on all 18 heavy-dilution grid substrates",
+         "verified_by": "verification/winding_identifiability.py section B",
+         "strength": "explicit witnesses, re-verified edge by edge; search class: relaxed, existence"},
+        {"id": "length-criterion", "kind": "theorem",
+         "statement": "short-generated cycle lattice plus one sub-2N winding cycle forces w unique up to sign, injectivity not needed",
+         "verified_by": "proof; instance checks via prior release scripts",
+         "strength": "universal theorem under checkable hypothesis"},
+        {"id": "full-cylinder-dihedral", "kind": "theorem",
+         "statement": "p=1 cylinders, N>=5: faithful embeddings differ by one dihedral element",
+         "verified_by": "proof; certificate counts (exactly 2 per substrate) in section A",
+         "strength": "universal theorem; certificates match count exactly"},
+        {"id": "faithful-certificates", "kind": "exhaustive-certificates",
+         "statement": "all 30 grid substrates: complete enumeration returns exactly {w, -w}",
+         "verified_by": "verification/winding_identifiability.py section A",
+         "strength": "per-instance proof by finite exhaustion; search class: faithful, complete"},
+        {"id": "folds", "kind": "counterexample-family",
+         "statement": "degree-0 step-bounded bijections exist at every N >= 3 (even-climb odd-descend construction); counts 12, 16, 24 at N = 6, 8, 12 under the f(0)=0 normalization",
+         "verified_by": "verification/winding_identifiability.py section C (counts); construction proof in the paper covers all N >= 3",
+         "strength": "construction proof + complete enumeration at N = 6, 8, 12"},
+        {"id": "n-recoverability-remark", "kind": "computational-remark",
+         "statement": "N equals max depth-level occupancy on all 30 grid substrates",
+         "verified_by": "verification/winding_identifiability.py section D",
+         "strength": "checked on the grid; theorems use declared N"},
+        {"id": "uniform-diluted-rigidity", "kind": "open-problem",
+         "statement": "uniform theorem for the heavy-dilution faithful class: OPEN",
+         "verified_by": "not applicable",
+         "strength": "open; boxed statement in the paper"}
+      ]
+    }
+  },
+  "environment": {
+    "python": ">=3.10", "dependencies": ["numpy (winding script only)"],
+    "determinism": "all substrates regenerated from stated integer seeds via random.Random"
+  }
+}
