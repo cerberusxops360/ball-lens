@@ -8,15 +8,17 @@ and what happens to negative results (they stay in the record, credited).
 
 In descending order of value to the program if you break them:
 
-1. **The identifiability boundary** (papers/WINDING-IDENTIFIABILITY.md).
-   The claim: winding is determined up to global sign over faithful
-   per-level-injective embeddings on every substrate of the studied
-   grid, and provably NOT determined over arbitrary constraint-satisfying
-   assignments. The strongest attack: exhibit a faithful nondegenerate
-   embedding of any grid substrate whose winding functional is not the
-   labeled one or its reflection. The enumeration claims to be complete,
-   so any such example refutes Theorem 3's implementation, not just a
-   corollary.
+1. **The identifiability threshold** (papers/WINDING-IDENTIFIABILITY.md,
+   revised 2026-08-04). The claim: winding is determined up to global
+   sign over faithful embeddings on every CERTIFIED substrate of the
+   studied grid, NOT on the diluted class generally; the program refuted
+   its own uniform conjecture with published counterexamples (section 7).
+   Two attacks now: exhibit a faithful nondegenerate embedding of a
+   certified grid substrate whose winding is not the labeled pair (this
+   would refute the certifier's completeness, the strongest possible
+   hit); or break the structural claims about the counterexample family,
+   reflection closure and the two-orbit onset, which rest on a wider
+   sweep than the five published instances.
 2. **Completeness of the exhaustive certifier** (Theorem 3 there). Read
    verification/winding_identifiability.py, function certify. If the
    backtracking skips any branch a faithful embedding could occupy, the
@@ -63,11 +65,13 @@ AUDIT.md asks the same favour this file does, aimed at the method.
   given Kim's classification, and the author has not located it stated
   explicitly. If you know a prior statement, the correct outcome is a
   citation, and reports to that effect are welcome.
-- **The uniform diluted-class theorem is OPEN** (the boxed problem,
-  WINDING-IDENTIFIABILITY section 7). The grid result is per-instance
-  exhaustion, deliberately not claimed as universal. Solving the open
-  problem in either direction is the single most valuable contribution
-  an outside mathematician can make here.
+- **The uniform diluted-class conjecture is now resolved negative by this
+  program's own counterexamples** (WINDING-IDENTIFIABILITY section 7,
+  with the correction record). What remains open, and is the single most
+  valuable contribution an outside mathematician can make here, is the
+  conditional problem: a checkable hypothesis H restoring uniqueness, and
+  the onset and proliferation questions for the orbit count m. The
+  counterexample family is published as the test set for any candidate H.
 - **Worst-case complexity of the certifier** is exponential; it is fast
   on the studied grid. Substrates that defeat it in practice would be
   interesting in themselves.

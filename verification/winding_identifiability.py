@@ -395,6 +395,25 @@ def main():
         print(f"  N={N}: degree counts {dict(sorted(degs.items()))} "
               f"{'PASS' if good else 'FAIL'}")
 
+    # E. Faithful counterexamples: complete enumeration refutes the
+    # uniform diluted-class conjecture (paper section 7). Each case must
+    # be NON-rigid with exactly the stated number of distinct signatures.
+    counterexamples = [
+        (8, 24, 0.65, 6, 4),
+        (8, 24, 0.60, 6, 4),
+        (8, 24, 0.55, 4, 4),
+        (8, 24, 0.55, 6, 4),
+        (5, 6, 0.45, 9, 8),
+    ]
+    print("E. Faithful counterexamples (complete enumeration; refutes the")
+    print("   uniform conjecture; see paper section 7):")
+    for (n, t, p, s, expect) in counterexamples:
+        rigid, nsig, nodes = certify(n, t, p, s)
+        good = (not rigid) and nsig == expect
+        ok = ok and good
+        print(f"  N={n} T={t} p={p:.2f} s={s}: sigs={nsig} (expect {expect}) "
+              f"{'NON-RIGID CONFIRMED' if good else 'FAIL'} nodes={nodes}")
+
     print("ALL PASS" if ok else "FAILURES PRESENT")
     return 0 if ok else 1
 

@@ -80,10 +80,18 @@
          "statement": "N equals max depth-level occupancy on all 30 grid substrates",
          "verified_by": "verification/winding_identifiability.py section D",
          "strength": "checked on the grid; theorems use declared N"},
-        {"id": "uniform-diluted-rigidity", "kind": "open-problem",
-         "statement": "uniform theorem for the heavy-dilution faithful class: OPEN",
+        {"id": "uniform-diluted-rigidity", "kind": "resolved-negative",
+         "statement": "uniform faithful-class rigidity is FALSE: counterexample substrates exist at and below the grid floor, each with signatures beyond the labeled pair",
+         "verified_by": "verification/winding_identifiability.py section E (complete enumeration per instance)",
+         "strength": "per-instance proof by finite exhaustion; resolved by this program 2026-08-04; correction record in paper section 7"},
+        {"id": "reflection-closure", "kind": "computational-observation",
+         "statement": "in every examined non-rigid instance the signature set is closed under global reflection and contains no zero signature; quotient count m = |Sigma/{+-1}| is a CANDIDATE order parameter (1 when rigid, 2 at onset, growing with dilution)",
+         "verified_by": "section E instances; wider sweep reported in paper section 7",
+         "strength": "observed on all examined instances; candidate terminology deliberate"},
+        {"id": "conditional-winding-rigidity", "kind": "open-problem",
+         "statement": "checkable hypothesis H restoring uniqueness; onset and proliferation of m: OPEN",
          "verified_by": "not applicable",
-         "strength": "open; boxed statement in the paper"}
+         "strength": "open; boxed statement in paper section 7"}
       ]
     }
   },

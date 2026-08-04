@@ -45,11 +45,27 @@ the overreading attack found every risky claim fenced; one geometric
 misdescription found and now corrected (above). The full debrief is
 published verbatim in COLD-REVIEW-DEBRIEF.md.
 
+## Post-rc1 correction (2026-08-04)
+
+The day after this candidate was tagged, this program refuted its own
+boxed open problem: uniform faithful-class winding rigidity is FALSE, with
+machine-verified counterexamples at and below the studied grid's dilution
+floor, including a 30-vertex hand-checkable exhibit. All thirty published
+certificates stand; what failed was the class-level framing, which read a
+five-seed sample as evidence about the class (expected counterexample
+count in that sample at the measured rate: ~0.13). The paper is revised
+with the counterexample family, a candidate order parameter for the loss
+of rigidity, a sharper conditional open problem, and a correction record.
+verification/winding_identifiability.py gains section E, which reproduces
+the counterexamples from stated seeds.
+
 ## Known open problems
 
-- Uniform diluted winding rigidity (the boxed problem,
-  WINDING-IDENTIFIABILITY section 7): a checkable hypothesis short of
-  per-substrate exhaustion, or counterexamples showing none exists.
+- Uniform diluted winding rigidity: RESOLVED NEGATIVE post-rc1 by this
+  program (see the correction above). Now open in conditional form: a
+  checkable hypothesis H restoring uniqueness, plus the onset and
+  proliferation questions for the orbit count m (WINDING-IDENTIFIABILITY
+  section 7).
 - Symbolic proofs of the whole-boundary forms 18D+8, 12D+8, 8D+6
   (verified computationally for 8 <= D <= 48 only).
 - Single-realization concentration of the cap conversion on random

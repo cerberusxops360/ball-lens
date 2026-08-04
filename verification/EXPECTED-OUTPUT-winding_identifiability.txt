@@ -83,4 +83,11 @@ C. Folds (complete enumeration of step-bounded bijections):
   N=6: degree counts {-1: 10, 0: 12, 1: 10} PASS
   N=8: degree counts {-1: 21, 0: 16, 1: 21} PASS
   N=12: degree counts {-1: 98, 0: 24, 1: 98} PASS
+E. Faithful counterexamples (complete enumeration; refutes the
+   uniform conjecture; see paper section 7):
+  N=8 T=24 p=0.65 s=6: sigs=4 (expect 4) NON-RIGID CONFIRMED nodes=190212
+  N=8 T=24 p=0.60 s=6: sigs=4 (expect 4) NON-RIGID CONFIRMED nodes=4925728
+  N=8 T=24 p=0.55 s=4: sigs=4 (expect 4) NON-RIGID CONFIRMED nodes=36608614
+  N=8 T=24 p=0.55 s=6: sigs=4 (expect 4) NON-RIGID CONFIRMED nodes=32535280
+  N=5 T=6 p=0.45 s=9: sigs=8 (expect 8) NON-RIGID CONFIRMED nodes=3296
 ALL PASS

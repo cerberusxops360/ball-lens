@@ -1,7 +1,9 @@
 # Identifiability of Winding on Diluted Causal Cylinders
 
 Author: Adam Bishop (ORCID 0009-0000-4569-3726)
-Date: 2026-08-03 | Status: proven where marked Theorem; all searches
+Date: 2026-08-03, revised 2026-08-04 (the uniform conjecture is resolved
+negative; correction record in section 7) | Status: proven where marked
+Theorem; all searches
 state their explored class; every numerical claim machine-verified
 (verification/winding_identifiability.py, a complete exhaustive
 certifier).
@@ -35,12 +37,18 @@ it is injective on each depth level (the generative model places at
 most one vertex per site). The faithful nondegenerate embeddings are
 the legitimate class C_legit.
 
-The answer, and the point of this note, is a sharp boundary:
+The answer is a threshold structure (an earlier version of this note
+called it a sharp boundary; the correction record in section 7 explains
+the change):
 
   Over arbitrary constraint-satisfying assignments, winding is NOT
   determined: explicit witnesses exist at heavy dilution.
-  Over the faithful class, winding IS determined up to one global sign,
-  proved on the entire studied grid.
+  Over the faithful class, winding is determined up to one global sign on
+  every certified substrate of the studied grid, and is NOT determined on
+  the diluted class generally. Faithfulness raises the dilution threshold
+  at which determinacy fails; it does not restore determinacy. Explicit
+  faithful counterexamples exist at and below the grid's dilution floor
+  (section 7).
 
 We write u(E; C_legit) for the common winding functional of the
 faithful nondegenerate embeddings where it is well-defined. The
@@ -55,8 +63,11 @@ refutes.
    (section 4).
 3. EXHAUSTIVE PER-INSTANCE PROOF on every remaining substrate of the
    studied grid, via complete finite enumeration (section 5).
-4. The UNIFORM diluted-class theorem is OPEN (section 7). The grid
-   result is not claimed as universal.
+4. The UNIFORM diluted-class conjecture is FALSE: faithful
+   counterexamples exist at and below the grid floor, machine-verified
+   (section 7). What remains open is the conditional problem: a checkable
+   hypothesis H restoring uniqueness, and the onset and proliferation
+   questions for the quotient count m defined there.
 
 ## 2. Negative direction: the relaxed class does not determine winding
 
@@ -175,6 +186,15 @@ the integer. Winding is therefore determined up to sign, at proof
 strength, on every substrate of the grid, including all eighteen where
 the relaxed class provably fails.
 
+Scope of this sampling, stated so the certificates are not read as more
+than they are: the grid's heaviest rung used seeds 1 to 5 at p = 0.65,
+where the non-rigid rate is now measured at roughly one in forty (forty
+seeds, post-release sweep). The expected number of counterexamples in the
+published sample was therefore about 0.13, and the grid was overwhelmingly
+likely to appear uniformly rigid whether or not the class is. Every
+certificate above is complete and stands; the class-level conclusion the
+sample suggested is corrected in section 7.
+
 ## 6. A counterexample family en route: folds
 
 Call a bijection f of Z_N step-bounded if every consecutive circle-step
@@ -193,39 +213,94 @@ case: they carry internal steps of size 2, which true edges (step bound
 1 against neighboring levels) exclude, so their exclusion is genuinely
 a cross-level phenomenon.
 
-## 7. Open problem (boxed; contributions welcome)
+## 7. The uniform conjecture is false: faithful counterexamples
 
-> **OPEN PROBLEM (uniform diluted winding rigidity).**
->
-> **Given:** a diluted causal cylinder substrate as in section 1
-> (parameters N >= 5, T, dilution p; faithful class C_legit as
-> defined), on which the length criterion of Theorem 1 FAILS (the
-> cycle lattice requires generators of length >= N).
->
-> **Wanted:** a checkable structural hypothesis H, short of
-> per-substrate exhaustion, such that H implies every pair of faithful
-> nondegenerate embeddings induces the same winding homomorphism up to
-> global sign; or a family of counterexamples showing no such uniform
-> hypothesis exists in the heavy-dilution regime.
->
-> **Known positive subclasses:** the length criterion (Theorem 1,
-> universal); full cylinders (Theorem 2, universal); every substrate
-> of the studied 30-instance grid (Theorem 3 certificates, per
-> instance, including all 18 heavy-dilution instances).
->
-> **Known negatives to respect:** in the RELAXED class (injectivity
-> dropped) rigidity is false at heavy dilution with explicit witnesses
-> (section 2), so any proof must use faithfulness essentially; and
-> single-level step-bound arguments are defeated by the fold
-> bijections of section 6 (degree-0 step-bounded bijections exist at
-> every N >= 3), so the mechanism must couple levels.
->
-> **Tools provided:** the complete certifier and witness constructor
-> (verification/winding_identifiability.py) regenerate every instance,
-> witness, and certificate from stated seeds.
+An earlier version of this note posed uniform diluted winding rigidity as
+an open problem in this section. It is resolved in the negative, by this
+program, the day after release. The correction record at the end of this
+section describes what changed and why.
 
-The author records this as open and would welcome resolution from any
-direction.
+**Resolution (unconditional case, negative).** There exist diluted causal
+cylinder substrates on which faithful nondegenerate embeddings realize
+winding homomorphisms beyond the labeled pair. The following family is
+ground-truthed by complete enumeration with every extra embedding
+independently validated (legal increments, per-level injectivity, full
+assignment, no zero signature); verification/winding_identifiability.py
+section E reproduces all five from their stated seeds.
+
+| N | T | p | seed | vertices | b1 | distinct signatures |
+|---|---|---|---|---|---|---|
+| 8 | 24 | 0.65 | 6 | 200 | 179 | 4 |
+| 8 | 24 | 0.60 | 6 | 200 | 144 | 4 |
+| 8 | 24 | 0.55 | 4 | 193 | 108 | 4 |
+| 8 | 24 | 0.55 | 6 | 200 | 118 | 4 |
+| 5 | 6 | 0.45 | 9 | 30 | 13 | 8 |
+
+Three remarks. The first substrate sits at the studied grid's own dilution
+floor, one seed beyond the published sample. The last has 30 vertices and
+42 edges and can be checked by hand. And the substrate (8, 24, 0.55, seed
+4) carries a support-1 witness: its second orbit differs from the labeled
+orbit in exactly one cycle coordinate.
+
+**Structure of the failure.** In every instance examined (the five above
+and roughly 275 further instances in a post-release sweep), the signature
+set Sigma is closed under the global reflection and contains no zero
+signature: the predicted Z2 symmetry survives intact, and every newly
+admitted winding class occurs together with its reflection partner. The
+quotient cardinality m = |Sigma / {+-1}| is a candidate order parameter
+for the loss of rigidity: it equals 1 on every certified rigid substrate,
+first rises to exactly 2 in the observed onset regime near the grid floor
+at N = 8, and grows under stronger dilution, reaching 144 observed
+reflection orbits at N = 5, T = 10, p = 0.45. The initial failure is
+therefore minimal, a single additional reflection orbit, but the
+minimality characterizes the onset regime, not the diluted class
+generally. Onset also depends strongly on N: at N = 5, dilution 0.65 is
+already majority non-rigid across seeds, while at N = 8 the measured rate
+at 0.65 is roughly one in forty. Typical second orbits at N = 8 differ
+from the labeled orbit on about twenty cycle coordinates; the recurrent
+minimal-support witnesses at small N are diagnostic objects, not
+representative ones.
+
+**What remains open (boxed; contributions welcome):**
+
+> **OPEN PROBLEM (conditional winding rigidity; onset and
+> proliferation).**
+>
+> **Wanted:** a checkable structural hypothesis H, short of per-substrate
+> exhaustion, such that H implies every pair of faithful nondegenerate
+> embeddings induces the same winding homomorphism up to global sign. H
+> must hold on the certified grid and fail on every substrate of the
+> counterexample family above; the family is the test set.
+>
+> **Two subproblems, possibly with different answers:** ONSET, which
+> structural feature permits m to move from 1 to 2; and PROLIFERATION,
+> which substrate invariant controls the growth of m once non-rigidity
+> exists.
+>
+> **Known constraints carried over:** any proof must use faithfulness
+> essentially, since the relaxed class fails with explicit witnesses
+> (section 2); and the mechanism must couple levels, since single-level
+> step-bound arguments are defeated by the fold bijections of section 6.
+> The minimal-support witnesses above are the natural objects from which
+> to infer H.
+>
+> **Tools provided:** the complete certifier, witness constructor, and
+> counterexample reproductions (verification/winding_identifiability.py)
+> regenerate every instance from stated seeds.
+
+**Correction record.** The first public version of this note (v2.0.0-rc1,
+2026-08-03) framed the results of sections 2 and 5 as a sharp boundary:
+relaxed class underdetermined, faithful class determined. That framing was
+wrong in shape, and the error is an instance of this program's own named
+failure mode: complete per-instance certificates over a five-seed sample
+at the heaviest dilution were allowed to read as evidence about the class,
+when the sample's expected counterexample count at the true rate was about
+0.13. The counterexamples were found by this program on 2026-08-04 by
+running the published certifier at and below the grid floor, and were
+independently reproduced before this revision was published. All thirty
+published certificates stand unchanged. The framing is corrected
+throughout this version, and this record is kept per the repository's
+standing practice of leaving corrections in the record.
 
 ## 8. Scope and provenance
 
